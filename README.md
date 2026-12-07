@@ -2,6 +2,11 @@ UNIFINDER — Tu futuro, en la mejor dirección
 ============================================
 
 CÓMO ABRIRLO
+---
+Desde nuestro sitio:
+https://unifinder.vercel.app/
+
+---
   1. Descomprime este .zip (no lo abras desde dentro del zip).
   2. Doble clic en  index.html  y se abre en tu navegador.
      (Si prefieres un servidor local:  python -m http.server 8000   y abre http://localhost:8000)
