@@ -1,0 +1,53 @@
+/* Ajuste de anchura y distribución del apartado de simulacros */
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+.app-shell { width: 100%; max-width: none; min-width: 0; }
+.topbar { width: 100%; max-width: none; min-width: 0; }
+.topbar-left, .topbar-right { min-width: 0; }
+.main-content { min-width: 0; width: 100%; }
+#view-simulacros { width: 100%; min-width: 0; }
+#view-simulacros .catalog-heading,
+#view-simulacros .uf-layout,
+#view-simulacros .uf-card { min-width: 0; width: 100%; }
+#view-simulacros .uf-layout {
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr);
+  align-items: start;
+  gap: 20px;
+}
+#view-simulacros .uf-card { padding: 22px; }
+#view-simulacros .uf-form { gap: 15px; }
+#view-simulacros .uf-field { min-width: 0; gap: 7px; }
+#view-simulacros .uf-field select,
+#view-simulacros .uf-field input,
+#view-simulacros .uf-field textarea {
+  width: 100%; min-width: 0; max-width: 100%;
+}
+#view-simulacros .uf-hint { overflow-wrap: anywhere; }
+#view-simulacros .uf-submit { width: 100%; min-height: 52px; }
+@media (max-width: 860px) {
+  .topbar { box-sizing: border-box; }
+  .main-content { box-sizing: border-box; width: 100%; max-width: 100%; }
+  #view-simulacros .catalog-heading { margin-bottom: 18px; }
+  #view-simulacros .catalog-heading > div { min-width: 0; width: 100%; }
+  #view-simulacros .catalog-heading h1 { font-size: clamp(1.55rem, 6vw, 2rem); overflow-wrap: anywhere; }
+  #view-simulacros .catalog-heading p:not(.eyebrow) { max-width: 62ch; font-size: .96rem; line-height: 1.6; }
+  #view-simulacros .uf-layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  #view-simulacros .uf-card { padding: 18px 16px; border-radius: 20px; }
+  #view-simulacros .uf-card h2 { margin-bottom: 3px; font-size: 1.08rem; }
+  #view-simulacros .uf-form { gap: 14px; }
+  #view-simulacros .uf-field { font-size: .9rem; }
+  #view-simulacros .uf-field select,
+  #view-simulacros .uf-field input { min-height: 48px; padding: 11px 13px; font-size:  .96rem; }
+  #view-simulacros .uf-hint { font-size: .82rem; line-height: 1.5; }
+  #view-simulacros #simHint { padding: 11px 12px; border-radius: 12px; background: var(--bg-card); }
+  #view-simulacros .uf-submit { min-height: 52px; margin-top: 1px; }
+}
+@media (max-width: 380px) {
+  #view-simulacros .uf-card { padding: 15px 13px; }
+  #view-simulacros .uf-field select,
+  #view-simulacros .uf-field input { font-size: .9rem; }
+}
+@media (min-width: 861px) {
+  #view-simulacros .catalog-heading { margin-bottom: 22px; }
+  #view-simulacros .uf-layout { max-width: 1080px; }
+  #view-simulacros .uf-form { gap: 16px; }
+}

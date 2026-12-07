@@ -1,0 +1,1055 @@
+{
+  "version": "1.0",
+  "fecha_corte": "2026-11-19",
+  "criterio": "Solo se habilitan carreras cuando estado=verificada y cada carrera tiene fuente oficial y sede/plantel identificable.",
+  "instituciones": {
+    "unam": {
+      "clave": "unam",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": "https://oferta.unam.mx/carreras.php",
+      "fecha_verificacion": null,
+      "nota": "Fuente oficial localizada. La lista por plantel y modalidad debe importarse y contrastarse antes de habilitar carreras."
+    },
+    "itesm": {
+      "clave": "itesm",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uanl": {
+      "clave": "uanl",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "udeg": {
+      "clave": "udeg",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "ipn": {
+      "clave": "ipn",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "udlaps": {
+      "clave": "udlaps",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaa": {
+      "clave": "uaa",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "anahuac": {
+      "clave": "anahuac",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unison": {
+      "clave": "unison",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uv": {
+      "clave": "uv",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uabc": {
+      "clave": "uabc",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "ugto": {
+      "clave": "ugto",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uam": {
+      "clave": "uam",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "upn": {
+      "clave": "upn",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "cinvestav": {
+      "clave": "cinvestav",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "colmex": {
+      "clave": "colmex",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unadm": {
+      "clave": "unadm",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uabcs": {
+      "clave": "uabcs",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uac": {
+      "clave": "uac",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unach": {
+      "clave": "unach",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uach": {
+      "clave": "uach",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uacj": {
+      "clave": "uacj",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uadec": {
+      "clave": "uadec",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "ucol": {
+      "clave": "ucol",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uagro": {
+      "clave": "uagro",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaeh": {
+      "clave": "uaeh",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uan": {
+      "clave": "uan",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uabjo": {
+      "clave": "uabjo",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "buap": {
+      "clave": "buap",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaq": {
+      "clave": "uaq",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uqroo": {
+      "clave": "uqroo",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaslp": {
+      "clave": "uaslp",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uas": {
+      "clave": "uas",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "ujat": {
+      "clave": "ujat",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uat": {
+      "clave": "uat",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uatx": {
+      "clave": "uatx",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uady": {
+      "clave": "uady",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaz": {
+      "clave": "uaz",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaemex": {
+      "clave": "uaemex",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaem": {
+      "clave": "uaem",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "umsnh": {
+      "clave": "umsnh",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uacm": {
+      "clave": "uacm",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uaaan": {
+      "clave": "uaaan",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "iteso": {
+      "clave": "iteso",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "ibero": {
+      "clave": "ibero",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "up": {
+      "clave": "up",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "lasalle": {
+      "clave": "lasalle",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "udem": {
+      "clave": "udem",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "itam": {
+      "clave": "itam",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "cide": {
+      "clave": "cide",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uag": {
+      "clave": "uag",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "uvm": {
+      "clave": "uvm",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unitec": {
+      "clave": "unitec",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "chapingo": {
+      "clave": "chapingo",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "tecnm": {
+      "clave": "tecnm",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unacar": {
+      "clave": "unacar",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unicach": {
+      "clave": "unicach",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "ujed": {
+      "clave": "ujed",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "itson": {
+      "clave": "itson",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "lasallebajio": {
+      "clave": "lasallebajio",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "caribe": {
+      "clave": "caribe",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "colef": {
+      "clave": "colef",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "colmich": {
+      "clave": "colmich",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "cimat": {
+      "clave": "cimat",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "cicese": {
+      "clave": "cicese",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "inaoe": {
+      "clave": "inaoe",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "enah": {
+      "clave": "enah",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "univa": {
+      "clave": "univa",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "unmar": {
+      "clave": "unmar",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "claustro": {
+      "clave": "claustro",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "cetys": {
+      "clave": "cetys",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "upaep": {
+      "clave": "upaep",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "mayab": {
+      "clave": "mayab",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_la_costa_sur_cucsur": {
+      "clave": "centro_universitario_de_la_costa_sur_cucsur",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_los_altos_cualtos": {
+      "clave": "centro_universitario_de_los_altos_cualtos",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_la_cienega_cucienega": {
+      "clave": "centro_universitario_de_la_cienega_cucienega",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_los_lagos_culagos": {
+      "clave": "centro_universitario_de_los_lagos_culagos",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_del_norte_cunorte": {
+      "clave": "centro_universitario_del_norte_cunorte",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_la_costa_cucosta": {
+      "clave": "centro_universitario_de_la_costa_cucosta",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_los_valles_cuvalles": {
+      "clave": "centro_universitario_de_los_valles_cuvalles",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_tonala_cutonala": {
+      "clave": "centro_universitario_de_tonala_cutonala",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_tlajomulco_cutlajomulco": {
+      "clave": "centro_universitario_de_tlajomulco_cutlajomulco",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_chapala_cuchapala": {
+      "clave": "centro_universitario_de_chapala_cuchapala",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_de_guadalajara_cugdl": {
+      "clave": "centro_universitario_de_guadalajara_cugdl",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_ciudad_guzman_itcg": {
+      "clave": "instituto_tecnologico_de_ciudad_guzman_itcg",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_pedagogica_nacional_unidad_144_upn_1": {
+      "clave": "universidad_pedagogica_nacional_unidad_144_upn_1",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_pedagogica_nacional_unidad_143_upn_1": {
+      "clave": "universidad_pedagogica_nacional_unidad_143_upn_1",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "tecnologico_superior_de_jalisco_tecmm_unidad_zap": {
+      "clave": "tecnologico_superior_de_jalisco_tecmm_unidad_zap",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "tecnologico_superior_de_jalisco_tecmm_unidad_cha": {
+      "clave": "tecnologico_superior_de_jalisco_tecmm_unidad_cha",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "tecnologico_superior_de_jalisco_tecmm_unidad_ara": {
+      "clave": "tecnologico_superior_de_jalisco_tecmm_unidad_ara",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_jalisco_utj": {
+      "clave": "universidad_tecnologica_de_jalisco_utj",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_la_zona_metropolitana": {
+      "clave": "universidad_tecnologica_de_la_zona_metropolitana",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_politecnica_de_la_zona_metropolitana": {
+      "clave": "universidad_politecnica_de_la_zona_metropolitana",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_colima": {
+      "clave": "instituto_tecnologico_de_colima",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_jiquilpan": {
+      "clave": "instituto_tecnologico_de_jiquilpan",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_morelia": {
+      "clave": "instituto_tecnologico_de_morelia",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_la_piedad": {
+      "clave": "instituto_tecnologico_de_la_piedad",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_tepic": {
+      "clave": "instituto_tecnologico_de_tepic",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_aguascalientes": {
+      "clave": "instituto_tecnologico_de_aguascalientes",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_leon": {
+      "clave": "instituto_tecnologico_de_leon",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_celaya": {
+      "clave": "instituto_tecnologico_de_celaya",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_queretaro": {
+      "clave": "instituto_tecnologico_de_queretaro",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_oaxaca": {
+      "clave": "instituto_tecnologico_de_oaxaca",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_tuxtepec": {
+      "clave": "instituto_tecnologico_de_tuxtepec",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_merida": {
+      "clave": "instituto_tecnologico_de_merida",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_hermosillo": {
+      "clave": "instituto_tecnologico_de_hermosillo",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_ensenada": {
+      "clave": "instituto_tecnologico_de_ensenada",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_zacatepec": {
+      "clave": "instituto_tecnologico_de_zacatepec",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_ciudad_valles": {
+      "clave": "instituto_tecnologico_de_ciudad_valles",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_veracruz": {
+      "clave": "instituto_tecnologico_de_veracruz",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_villahermosa": {
+      "clave": "instituto_tecnologico_de_villahermosa",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_cancun": {
+      "clave": "instituto_tecnologico_de_cancun",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_acapulco": {
+      "clave": "instituto_tecnologico_de_acapulco",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_pachuca": {
+      "clave": "instituto_tecnologico_de_pachuca",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_tlalnepantla": {
+      "clave": "instituto_tecnologico_de_tlalnepantla",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_chihuahua": {
+      "clave": "instituto_tecnologico_de_chihuahua",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_saltillo": {
+      "clave": "instituto_tecnologico_de_saltillo",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "instituto_tecnologico_de_durango": {
+      "clave": "instituto_tecnologico_de_durango",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_nayarit": {
+      "clave": "universidad_tecnologica_de_nayarit",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_queretaro_uteq": {
+      "clave": "universidad_tecnologica_de_queretaro_uteq",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_san_luis_potosi": {
+      "clave": "universidad_tecnologica_de_san_luis_potosi",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_leon": {
+      "clave": "universidad_tecnologica_de_leon",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_tecnologica_de_puebla": {
+      "clave": "universidad_tecnologica_de_puebla",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_politecnica_de_pachuca": {
+      "clave": "universidad_politecnica_de_pachuca",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_politecnica_de_queretaro": {
+      "clave": "universidad_politecnica_de_queretaro",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_politecnica_de_sinaloa": {
+      "clave": "universidad_politecnica_de_sinaloa",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_intercultural_de_chiapas_unich": {
+      "clave": "universidad_intercultural_de_chiapas_unich",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_intercultural_del_estado_de_mexico_u": {
+      "clave": "universidad_intercultural_del_estado_de_mexico_u",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_intercultural_del_estado_de_puebla_u": {
+      "clave": "universidad_intercultural_del_estado_de_puebla_u",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "universidad_intercultural_maya_de_quintana_roo_u": {
+      "clave": "universidad_intercultural_maya_de_quintana_roo_u",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    },
+    "centro_universitario_del_sur_cusur": {
+      "clave": "centro_universitario_del_sur_cusur",
+      "estado": "pendiente",
+      "carreras": [],
+      "fuente_oficial": null,
+      "fecha_verificacion": null,
+      "nota": "Pendiente de consulta y contraste con la oferta oficial vigente."
+    }
+  }
+}

@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UniFinder — Tu futuro, en la mejor dirección</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<meta name="theme-color" content="#0a0d1c">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/estilos-2.css') }}">
+</head>
+<body>
+
+<div class="modal-overlay" id="universityDetailOverlay" aria-hidden="true">
+  <section class="modal-box university-detail-box" role="dialog" aria-modal="true" aria-labelledby="universityDetailTitle">
+    <div class="modal-header">
+      <div class="modal-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9l8-5 8 5v10H4z"/><path d="M9 19v-6h6v6"/></svg></div>
+      <h3 id="universityDetailTitle"></h3>
+      <button class="modal-close" id="universityDetailClose" type="button" aria-label="Cerrar detalle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <p class="university-detail-location" id="universityDetailLocation"></p>
+    <div class="university-gallery-main">
+      <img id="universityDetailImage" src="" alt="">
+      <button class="gallery-control gallery-control--previous" id="universityImagePrevious" type="button" aria-label="Imagen anterior">‹</button>
+      <button class="gallery-control gallery-control--next" id="universityImageNext" type="button" aria-label="Imagen siguiente">›</button>
+    </div>
+    <div class="university-gallery-thumbnails" id="universityGalleryThumbnails"></div>
+    <p class="university-detail-description" id="universityDetailDescription"></p>
+    <div class="university-detail-ficha" id="universityDetailFicha" hidden></div>
+    <div class="university-detail-actions">
+      <button class="favorite-btn" id="universityDetailFavorite" type="button"></button>
+      <button class="btn-secondary" id="universityDetailSimulacro" type="button">Hacer simulacro</button>
+      <button class="btn-secondary" id="universityDetailDone" type="button">Cerrar</button>
+    </div>
+  </section>
+</div>
+
+<div class="app-shell">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-toggle-mobile" id="btnMenuMobile" aria-label="Abrir menú">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <button class="brand-home" id="btnHome" type="button" aria-label="UniFinder, volver a Inicio">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none">
+          <path d="M4 12L16 6L28 12L16 18L4 12Z" fill="#8b5cf6"/>
+          <path d="M9 15V22L16 26L23 22V15" stroke="#4f8cff" stroke-width="2" fill="none"/>
+        </svg>
+        <span class="brand-name">Uni<span class="accent">Finder</span></span>
+      </button>
+    </div>
+    <div class="topbar-right">
+      <button class="icon-btn" aria-label="Notificaciones">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Mi perfil">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar-collapse-btn" id="btnCollapse">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        <span class="label">Colapsar</span>
+      </button>
+
+      <nav class="sidebar-scroll">
+        <button class="nav-item active" data-view="inicio">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+          <span class="label">Inicio</span>
+        </button>
+        <button class="nav-item" data-view="explorar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span class="label">Explorar</span>
+        </button>
+        <button class="nav-item" data-view="favoritos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg>
+          <span class="label">Favoritos</span>
+        </button>
+        <button class="nav-item" data-view="metas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+          <span class="label">Metas</span>
+        </button>
+        <button class="nav-item" data-view="simulacros">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          <span class="label">Examen</span>
+        </button>
+        <button class="nav-item" data-view="perfil">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <span class="label">Perfil</span>
+        </button>
+        <button class="nav-item" data-view="configuracion">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.34 1.87l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.7 1.7 0 00-1.87-.34 1.7 1.7 0 00-1 1.55V21a2 2 0 01-4 0v-.09a1.7 1.7 0 00-1-1.55 1.7 1.7 0 00-1.87.34l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.7 1.7 0 004.6 15a1.7 1.7 0 00-1.55-1H3a2 2 0 010-4h.09A1.7 1.7 0 004.6 9a1.7 1.7 0 00-.34-1.87l-.06-.06a2 2 0 112.83-2.83l.06.06A1.7 1.7 0 009 4.6a1.7 1.7 0 001-1.55V3a2 2 0 014 0v.09a1.7 1.7 0 001 1.55 1.7 1.7 0 001.87-.34l.06-.06a2 2 0 112.83 2.83l.06.06a1.7 1.7 0 00-.34 1.87v0a1.7 1.7 0 001.55 1H21a2 2 0 010 4h-.09a1.7 1.7 0 00-1.55 1z"/></svg>
+          <span class="label">Ajustes</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        Tu futuro empieza con una buena decisión.
+        <div class="rule"></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section id="view-inicio">
+        <div class="hero">
+          <div class="hero-logo">
+            <svg width="46" height="46" viewBox="0 0 32 32" fill="none">
+              <path d="M4 12L16 6L28 12L16 18L4 12Z" fill="#8b5cf6"/>
+              <path d="M9 15V22L16 26L23 22V15" stroke="#4f8cff" stroke-width="2" fill="none"/>
+            </svg>
+            <span class="brand-name">Uni<span class="accent">Finder</span></span>
+          </div>
+          <p class="hero-tagline">Tu futuro, en la mejor dirección</p>
+          <h1>Encuentra la universidad <span class="accent">ideal</span> para ti</h1>
+          <p class="lead">Analizamos lo que te gusta, tu promedio, tu localidad, la cercanía y tu presupuesto para mostrarte las mejores opciones en México.</p>
+        </div>
+
+        <button class="cta-start" id="btnComenzar">
+          <span class="cta-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y16.65"/></svg>
+          </span>
+          <span class="cta-text">
+            <strong>Comenzar</strong>
+            <span>Responde unas preguntas y recibe tu recomendación personalizada</span>
+          </span>
+          <span class="cta-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg>
+          </span>
+        </button>
+
+        <div class="cards-grid" id="cardsGrid">
+          <button class="req-card" data-card="gustos">
+            <div class="req-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="req-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg></div>
+            <h3>Tus gustos</h3>
+            <p data-default="Carreras, áreas de interés, estilo de vida">Carreras, áreas de interés, estilo de vida</p>
+            <span class="req-chevron">›</span>
+          </button>
+          <button class="req-card" data-card="promedio">
+            <div class="req-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="req-icon">▤</div>
+            <h3>Tu promedio</h3>
+            <p data-default="Desde tu último grado o examen">Desde tu último grado o examen</p>
+            <span class="req-chevron">›</span>
+          </button>
+          <button class="req-card" data-card="localidad">
+            <div class="req-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="req-icon">⌖</div>
+            <h3>Tu localidad</h3>
+            <p data-default="Ciudad o estado, y qué tan lejos podrías mudarte">Ciudad o estado, y qué tan lejos podrías mudarte</p>
+            <span class="req-chevron">›</span>
+          </button>
+          <button class="req-card" data-card="presupuesto">
+            <div class="req-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="req-icon">◎</div>
+            <h3>Presupuesto</h3>
+            <p data-default="Cuánto puedes invertir y opciones de becas">Cuánto puedes invertir y opciones de becas</p>
+            <span class="req-chevron">›</span>
+          </button>
+          <button class="req-card" data-card="plantel">
+            <div class="req-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="req-icon">▦</div>
+            <h3>Plantel</h3>
+            <p data-default="Becas, laboratorios, aulas, bibliotecas e idiomas">Becas, laboratorios, aulas, bibliotecas e idiomas</p>
+            <span class="req-chevron">›</span>
+          </button>
+          <button class="req-card req-card--historial" data-card="aspiraciones">
+            <div class="req-icon">▤</div>
+            <h3>Aspiraciones</h3>
+            <p id="pAspiracionesResumen">Aún no tienes búsquedas guardadas</p>
+            <span class="req-chevron">›</span>
+          </button>
+        </div>
+
+        <div class="search-zone">
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="progress-label" id="progressLabel">0 de 5 apartados completados</div>
+          <button class="btn-buscar" id="btnBuscar" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            Buscar mi universidad ideal
+          </button>
+        </div>
+
+        <div class="tagline-bar">
+          <span class="slash">//</span>
+          <span class="dot-icon">⌖</span>
+          <span>No es solo una universidad... es el inicio de lo que quieres ser.</span>
+          <span class="slash">//</span>
+        </div>
+
+        <div class="results-section" id="resultsSection">
+          <h2>Tus mejores opciones</h2>
+          <p class="results-sub" id="resultsSub">Universidades sugeridas según lo que compartiste.</p>
+          <div class="results-list" id="resultsList"></div>
+        </div>
+      </section>
+
+      <section id="view-explorar" class="catalog-view" style="display:none">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">CATÁLOGO</p>
+            <h1>Explorar universidades</h1>
+            <p>Conoce las instituciones disponibles y guarda las que te interesen.</p>
+          </div>
+          <label class="catalog-search">
+            <span class="sr-only">Buscar por universidad o ubicación</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y16.65"/></svg>
+            <input id="universitySearch" type="search" placeholder="Universidad o ciudad">
+          </label>
+        </div>
+        <p class="catalog-count" id="catalogCount" aria-live="polite"></p>
+        <div class="explore-grid catalog-grid" id="exploreGrid"></div>
+        <p class="empty-state" id="exploreEmpty" hidden>No hay universidades que coincidan con tu búsqueda.</p>
+      </section>
+
+      <section id="view-favoritos" class="catalog-view" style="display:none">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">TU LISTA</p>
+            <h1>Universidades favoritas</h1>
+            <p>Las instituciones que guardes en Explorar aparecerán aquí.</p>
+          </div>
+        </div>
+        <div class="favorite-grid catalog-grid" id="favoriteGrid"></div>
+      </section>
+
+      <section id="view-metas" class="catalog-view" style="display:none"></section>
+      <section id="view-simulacros" class="catalog-view" style="display:none"></section>
+
+      <!-- PERFIL ACTUALIZADO -->
+      <section id="view-perfil" class="catalog-view" style="display:none">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">CUENTA</p>
+            <h1>Mi perfil</h1>
+            <p>Accede a tu cuenta para sincronizar tus datos entre dispositivos.</p>
+          </div>
+        </div>
+
+        <div class="profile-layout">
+          <form class="profile-card profile-form" id="loginForm">
+            <h2>Acceder a UniFinder</h2>
+            <p class="profile-hint">
+              Inicia sesión o crea una cuenta para sincronizar tus datos entre dispositivos.
+            </p>
+
+            <label class="profile-field" for="profileName">Nombre</label>
+            <input id="profileName" name="name" type="text"
+              autocomplete="name" maxlength="80" placeholder="Tu nombre">
+
+            <label class="profile-field" for="profileEmail">Correo electrónico</label>
+            <input id="profileEmail" name="email" type="email"
+              autocomplete="email" required maxlength="120"
+              placeholder="tu@correo.com">
+
+            <label class="profile-field" for="profileCareer">Carrera o área de interés</label>
+            <input id="profileCareer" name="career" type="text"
+              maxlength="120" placeholder="Ej. Medicina">
+
+            <label class="profile-field" for="profilePassword">Contraseña</label>
+            <input id="profilePassword" name="password" type="password"
+              autocomplete="current-password" required minlength="8"
+              placeholder="Mínimo 8 caracteres">
+
+            <button class="btn-primary profile-submit" type="submit">
+              Iniciar sesión
+            </button>
+
+            <button class="btn-secondary" id="registerAccount" type="button">
+              Crear cuenta
+            </button>
+          </form>
+
+          <div class="profile-card profile-summary" id="profileSummary"
+            aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="view-configuracion" class="catalog-view" style="display:none"></section>
+    </main>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-icon" id="modalIcon"></div>
+      <h3 id="modalTitle"></h3>
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-error" id="modalError">Completa los campos obligatorios antes de guardar.</div>
+    <div class="modal-footer">
+      <button class="btn-secondary" id="modalCancel">Cancelar</button>
+      <button class="btn-primary" id="modalSave">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='data/universidades.js') }}"></script>
+<script src="{{ url_for('static', filename='js/01-asistente-y-pagina.js') }}"></script>
+<script src="{{ url_for('static', filename='js/02-catalogo-favoritos-detalle.js') }}"></script>
+<script src="{{ url_for('static', filename='js/03-banco-preguntas-1.js') }}"></script>
+<script src="{{ url_for('static', filename='js/04-banco-preguntas-2.js') }}"></script>
+<script src="{{ url_for('static', filename='js/05-banco-preguntas-niveles.js') }}"></script>
+<script src="{{ url_for('static', filename='js/06-ajustes-colores-ficha.js') }}"></script>
+<script src="{{ url_for('static', filename='js/00-catalogo-carreras.js') }}"></script>
+<script src="{{ url_for('static', filename='js/07-busqueda-metas-simulacros.js') }}"></script>
+<script src="{{ url_for('static', filename='js/08-menu-desplegable.js') }}"></script>
+<script src="{{ url_for('static', filename='js/09-banco-preguntas-ampliado.js') }}"></script>
+<script src="{{ url_for('static', filename='js/11-banco-5700-preguntas.js') }}"></script>
+<script src="{{ url_for('static', filename='js/10-perfil-funciones.js') }}"></script>
+<script src="{{ url_for('static', filename='js/12-supabase-auth.js') }}"></script>
+</body>
+</html>
